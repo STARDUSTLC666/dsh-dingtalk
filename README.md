@@ -2,9 +2,9 @@
 
 # DingTalk
 
-> **把 DSH 的任务结果安全、整齐地送到钉钉群。**
+> **把构建结果、测试摘要或任务进度发到钉钉群。**
 
-DeepSeek Harness（`>=0.2.2-rc.3`）钉钉群自定义机器人插件，支持纯文本 / Markdown 推送、HMAC-SHA256 加签校验与本地无打扰配置自检。
+在 DeepSeek Harness 中配置钉钉自定义机器人的 Webhook 和加签密钥。先运行本地配置检查，群里不会收到测试消息。发送时可以选择纯文本或 Markdown。需要 DSH `>=0.2.2-rc.3`。
 
 [![npm](https://img.shields.io/npm/v/dsh-dingtalk)](https://www.npmjs.com/package/dsh-dingtalk) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dingtalk-downloads.svg)](https://www.npmjs.com/package/dsh-dingtalk) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dingtalk-total-downloads.svg)](https://www.npmjs.com/package/dsh-dingtalk)
 

@@ -2,9 +2,9 @@
 
 # DingTalk
 
-> **Send DSH task results straight to your DingTalk group—signed, masked, and spam-free.**
+> **Send build results, test summaries and progress updates to a DingTalk group.**
 
-DingTalk custom webhook notification plugin for DeepSeek Harness (`>=0.2.2-rc.3`), supporting plain-text and Markdown delivery, HMAC-SHA256 signing, live settings, and silent health checks.
+Configure a custom robot webhook and its signing secret in DeepSeek Harness. Check the settings locally without posting to the group, then send plain text or Markdown. Requires DSH `>=0.2.2-rc.3`.
 
 [![npm](https://img.shields.io/npm/v/dsh-dingtalk)](https://www.npmjs.com/package/dsh-dingtalk) [![downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dingtalk-downloads.svg)](https://www.npmjs.com/package/dsh-dingtalk) [![total downloads](https://raw.githubusercontent.com/STARDUSTLC666/dsh-suite/npm-downloads/assets/dsh-dingtalk-total-downloads.svg)](https://www.npmjs.com/package/dsh-dingtalk)
 
